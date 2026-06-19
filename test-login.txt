@@ -1,1 +1,2 @@
 Test 1: Connexion via Google uniquement
+Test 1 : Connexion avec mot de passe valide
